@@ -1205,34 +1205,6 @@
     flex-shrink: 0;
 }
 
-.page-home .stats-row {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 100px;
-    flex-wrap: wrap;
-    padding-top: 32px;
-    border-top: 1px solid var(--border-subtle);
-}
-
-.stat-item {
-    text-align: center;
-}
-
-.stat-value {
-    font-size: 32px;
-    font-weight: 800;
-    color: var(--syntax-stat);
-}
-
-.stat-label {
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    color: var(--text-muted);
-    margin-top: 4px;
-}
-
 /* ABOUT PAGE */
 .page-about {
     padding: 48px 56px;

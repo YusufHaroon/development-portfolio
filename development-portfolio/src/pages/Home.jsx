@@ -156,20 +156,6 @@ export default function Home({ onNavigate }) {
                     Contact
                 </button>
             </div>
-
-            <div className="stats-row">
-                {[
-                    { value: '2+', label: 'Years' },
-                    { value: '5+', label: 'Projects' },
-                    { value: '∞', label: 'Curiosity' },
-                    { value: '↑', label: 'Always Learning' },
-                ].map(s => (
-                    <div key={s.label} className="stat-item">
-                        <div className="stat-value">{s.value}</div>
-                        <div className="stat-label">{s.label}</div>
-                    </div>
-                ))}
-            </div>
         </div>
     )
 }

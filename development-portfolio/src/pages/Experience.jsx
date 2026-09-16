@@ -1,8 +1,18 @@
 const TIMELINE = [
     {
+        company: 'Datacalibre',
+        role: 'Lead Brand Developer',
+        period: 'Aug 2026 – Present',
+        bullets: [
+            'Developed the complete brand identity and digital presence for Datacalibre, including website, marketing materials, and internal tools.',
+            'Worked on the UI/UX design and front-end development of the the Datacalibre website and internal dashboard, ensuring a seamless user experience and responsive design.',
+            'Lead a team of multiple developers and designers, coordinating tasks, setting deadlines, and ensuring high-quality deliverables.',
+        ],
+    },
+    {
         company: 'Data Pulse Technologies',
         role: 'Brand Developer',
-        period: 'Dec 2024 – Present',
+        period: 'Dec 2024 – Aug 2026',
         bullets: [
             'Developed and maintained digital brand systems, ensuring consistency across web applications, dashboards, and marketing platforms.',
             'Collaborated on front-end focused projects involving UI implementation, design-to-code handoff, and optimization of visual components.',
