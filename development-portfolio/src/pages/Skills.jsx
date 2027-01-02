@@ -9,7 +9,7 @@ const SKILLS = [
     },
     {
         category: 'Database & Storage',
-        items: ['MongoDB', 'MySQL', 'Firebase', 'Supabase', 'ChromaDB', 'Appwrite'],
+        items: ['MongoDB', 'MySQL', 'Firebase', 'PostgreSQL', 'ChromaDB', 'Appwrite'],
     },
     {
         category: 'Libraries',
@@ -17,7 +17,7 @@ const SKILLS = [
     },
     {
         category: 'Design',
-        items: ['Figma', 'Canva', 'Adobe Illustrator', 'Adobe Photoshop', 'Framer'],
+        items: ['Figma', 'Canva', 'Adobe Illustrator', 'Adobe Photoshop', 'Aseprite', 'Framer'],
     },
 ]
 
